@@ -15,8 +15,8 @@ group centos {
 }
 
 variable TAG_SUFFIX { default = "latest" }
-variable RUNNER_VERSION { default = "2.338.2" }
-variable RUNNER_CONTAINER_HOOKS_VERSION { default = "0.8.1" }
+variable RUNNER_VERSION { default = "2.339.0" }
+variable RUNNER_CONTAINER_HOOKS_VERSION { default = "0.9.0" }
 variable DOCKER_VERSION { default = "24.0.7" }
 
 target actions-runner-dind-ubuntu-22-04 {
